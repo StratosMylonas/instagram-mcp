@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Local Cursor config (copy from .cursor/mcp.json.example)
+.cursor/mcp.json
+
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
