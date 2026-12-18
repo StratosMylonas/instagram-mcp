@@ -1,5 +1,6 @@
 # Instagram MCP Server
 
+[![CI](https://github.com/StratosMylonas/instagram-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/StratosMylonas/instagram-mcp/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522-339933?logo=nodedotjs&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-SDK%20v2-000000)
@@ -82,7 +83,7 @@ The MCP layer only maps validated input to client calls, so all Instagram-specif
 **Requirements:** Node.js 22 or newer, an Instagram **Business or Creator** account, and a Meta Business app with an Instagram access token. The [setup guide](docs/SETUP.md) walks through creating the app and token step by step.
 
 ```bash
-git clone <this-repo-url> instagram-mcp
+git clone https://github.com/StratosMylonas/instagram-mcp.git
 cd instagram-mcp
 npm install
 cp .env.example .env        # add INSTAGRAM_ACCESS_TOKEN and INSTAGRAM_USER_ID
